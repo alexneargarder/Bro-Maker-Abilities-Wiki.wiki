@@ -3,6 +3,8 @@ Some variables don't have an impact, because they are for enemies.
 
 Note: Sprite and texture variables like `sprite`, `gunSprite`, `Avatar`, and `SpecialIcons` should be set in the `parameters` section instead. See [[Parameters]] for details.
 
+Note: To attach a vanilla special, melee, or passive ability preset to a bro, use the top-level `special`, `melee`, and `passives` fields described on [[Specials & Melees]]. Some variables below work alongside the ability system: `originalSpecialAmmo`, for example, sets the bro's starting special ammo pool, which any attached special reads at runtime. Others like `specialGrenade` are only used when no ability-system special is attached; if you attach a grenade-throw preset such as `Rambro`, the grenade comes from the preset's `grenadeName` field and `specialGrenade` is ignored.
+
 # Variables
 ## Global
 

@@ -4,10 +4,12 @@ Inside your [[BroMaker_Storage|Finding-the-Mods-Folder]] folder, create a subfol
 ```json
 {
   "name": "ExampleName",
-  "characterPreset": "CustomHero",
+  "characterPreset": "Rambro",
   "parameters": {},
   "cutscene": {},
-  "abilities": {},
+  "special": {},
+  "melee": {},
+  "passives": [],
   "unlockConfig": {},
   "beforeAwake": {},
   "afterAwake": {},
@@ -29,17 +31,7 @@ Inside the JSON there are multiple keys and values. Each has its purpose.
 * `"characterPreset"` is the "base" of the character. It can be the name of a [[vanilla bro|Vanilla Bro Presets]] or a custom preset you've created via programming. For a custom preset, this value must match the first argument of your bro class's `[HeroPreset(...)]` attribute.
 * `"parameters"` have variables that can be set to control various aspects about the character's avatar, special icons, etc. See [[Parameters]]
 * `"cutscene"` contains variables that control the cutscene that is played when you unlock the character. See [[Cutscenes]]
-* `"abilities"`: contains abilities to call at a certain moment.
-Example:
-```json
-{
-  "abilities": {
-    "GrenadeThrow": ["UseSpecial"]
-  }
-}
-```
-The grenade throw ability is going to be called when the player presses the special key/button.
-
+* `"special"`, `"melee"`, `"passives"` attach vanilla ability presets to your bro and configure their fields. Each slot takes a `"preset"` name plus any field overrides. See [[Specials & Melees]] for the JSON format and [[Special Presets]], [[Melee Presets]], [[Passive Presets]] for the available presets. These fields only work when `"characterPreset"` is a vanilla bro name (`"CustomHero"` and `"SwordHero"` don't support the ability system).
 * `"unlockConfig"` controls how the bro is unlocked. By default bros are always available, but you can require rescuing bros or completing a custom level. See [[Unlock Configuration]]
 * `"beforeAwake" "afterAwake" "beforeStart" "afterStart"` are called before or after the methods [Start](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html) or [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html).  
 Inside them, you put the variable name and the value you want to assign to it.
