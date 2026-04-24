@@ -93,7 +93,7 @@ Note: To attach a vanilla special, melee, or passive ability preset to a bro, us
   "disarmedGunMaterial": "filename.png"
 }
 ```
-Note: `sprite`, `gunSprite`, `SpecialIcons`, and `Avatar` textures should be set in the `parameters` section. See [[Parameters]] for details. For an overview of every sprite a bro can use and where each is configured, see [[Spritesheets#where-to-set-each-sprite]].
+Note: `sprite`, `gunSprite`, `SpecialIcons`, and `Avatar` textures should be set in the `parameters` section. See [[Parameters]] for details. For an overview of every sprite a bro can use and where each is configured, see [[Spritesheets|Spritesheets#where-to-set-each-sprite]].
 
 # Grenade Names
 
